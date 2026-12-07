@@ -19,6 +19,22 @@ resource "google_org_policy_policy" "org_enforce_storage_audit_logging" {
   depends_on = [google_project.project]
 }
 
+resource "google_org_policy_policy" "org_enforce_os_config_policy" {
+  name   = "${data.google_organization.org.id}/policies/compute.requireOsConfig"
+  parent = data.google_organization.org.id
+
+  spec {
+    rules {
+      enforce = "true"
+    }
+  }
+
+  # ADC setting quota isn't picked up as expected for Org V2 calls,
+  # Will need to manually set this and retry again on first attempt.
+  # e.g export GOOGLE_CLOUD_QUOTA_PROJECT=google_project.project.project_id
+  depends_on = [google_project.project]
+}
+
 
 resource "google_folder_organization_policy" "folder_restrict_resource_location" {
   folder     = google_folder.environment_folder.name
