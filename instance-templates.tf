@@ -38,6 +38,11 @@ resource "google_compute_region_instance_template" "generic_instance_template" {
     scopes = ["cloud-platform"]
   }
 
+  metadata = {
+    # Enable VM Manager - osconfig-agent (Patch, OS Policies, OS Inventory)
+    enable-osconfig = "TRUE"
+  }
+
   depends_on = [
     google_service_account.generic_instance_template_service_account,
     google_compute_resource_policy.generic_template_back_up_disk_policy,
