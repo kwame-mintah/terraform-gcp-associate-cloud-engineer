@@ -19,4 +19,7 @@ include {
 inputs = {
   env_prefix  = "${local.environment}"
   environment = "development"
+  gcp_default_labels = {
+    "${local.environment}" = "development"
+  }
 }
