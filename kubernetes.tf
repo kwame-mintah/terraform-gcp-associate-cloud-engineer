@@ -53,7 +53,7 @@ resource "kubernetes_deployment_v1" "hello_world_workload" {
       spec {
         container {
           name  = "${var.environment}-hello-world-by-paulbouwer-container"
-          image = "ghcr.io/paulbouwer/hello-kubernetes@sha256:1334b75ba21ee791e57aa14c55205d5f1fc9d8f53cbd21eea121d689df2737ad"
+          image = "paulbouwer/hello-kubernetes@sha256:0976b7ccb7046133c76647c87b6b5eda78e2577b2c725c603f929202b8131e92"
           security_context {
             capabilities {
               drop = ["ALL"]

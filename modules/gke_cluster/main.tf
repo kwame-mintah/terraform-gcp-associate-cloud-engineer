@@ -28,9 +28,10 @@ resource "google_container_cluster" "gke" {
 
   # enable_intranode_visibility = true (conflicts with enable_autopilot configuration above)
 
-  release_channel {
-    channel = "EXTENDED"
-  }
+  # Autopilot clusters are not eligible for the extended channel.
+  # release_channel {
+  #   channel = "EXTENDED"
+  # }
 
   # Set `deletion_protection` to `true` will ensure that one cannot
   # accidentally delete this instance by use of Terraform.
