@@ -4,7 +4,7 @@
 
 #trivy:ignore:gcp-0066
 resource "google_storage_bucket" "app_engine_zip_bucket" {
-  #checkov:skip=CKV_GCP_62:out of scope for this demostration.
+  #checkov:skip=CKV_GCP_62:out of scope for this demonstration.
   name                     = "app-engine-static-content-${local.org_suffix}"
   location                 = var.gcp_region
   project                  = google_project.project.project_id

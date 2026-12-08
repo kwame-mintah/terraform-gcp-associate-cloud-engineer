@@ -18,5 +18,9 @@ terraform {
       source  = "hashicorp/local"
       version = "~> 2.9.1"
     }
+    kubernetes = {
+      source  = "hashicorp/kubernetes"
+      version = "~> 3.2.1"
+    }
   }
 }

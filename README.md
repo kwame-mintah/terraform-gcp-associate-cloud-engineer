@@ -73,6 +73,7 @@ Code formatting and documentation for `variables` and `outputs` is generated usi
 | <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >= 1.5.7, <= 1.9.0 |
 | <a name="requirement_archive"></a> [archive](#requirement\_archive) | ~> 2.8.1 |
 | <a name="requirement_google"></a> [google](#requirement\_google) | ~> 7.22.0 |
+| <a name="requirement_kubernetes"></a> [kubernetes](#requirement\_kubernetes) | ~> 3.2.1 |
 | <a name="requirement_local"></a> [local](#requirement\_local) | ~> 2.9.1 |
 | <a name="requirement_time"></a> [time](#requirement\_time) | ~> 0.13.1 |
 
@@ -82,7 +83,7 @@ Code formatting and documentation for `variables` and `outputs` is generated usi
 |------|---------|
 | <a name="provider_archive"></a> [archive](#provider\_archive) | 2.8.1 |
 | <a name="provider_google"></a> [google](#provider\_google) | 7.22.0 |
-| <a name="provider_kubernetes"></a> [kubernetes](#provider\_kubernetes) | 3.6.0 |
+| <a name="provider_kubernetes"></a> [kubernetes](#provider\_kubernetes) | 3.2.1 |
 | <a name="provider_local"></a> [local](#provider\_local) | 2.9.1 |
 | <a name="provider_time"></a> [time](#provider\_time) | 0.13.1 |
 
