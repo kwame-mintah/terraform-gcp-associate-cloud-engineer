@@ -1,6 +1,6 @@
 # Kubernetes ------------------------------------
 # -----------------------------------------------
-# It's kinda cool being to orchestrator all these pods
+# It's kinda cool being an orchestrator all these pods
 
 data "google_client_config" "default" {}
 
