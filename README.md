@@ -9,6 +9,12 @@ per environment and is simple to implement. There are challenges such as deployi
 
 ![Environment Oriented Hierarchy](./docs/gcloud_environment_oriented_hierarchy.png)
 
+## Disclaimer
+
+Not all resources related to this certification will be created via Terraform, between a mixture of work and
+having to deal with trivy and checkov finding misconfiguration, often find it best to just read about the google
+platform resource and not attempt to reproduce via Terraform.
+
 ### Dependencies
 
 - [gcloud](https://cloud.google.com/sdk/docs/install)
