@@ -8,6 +8,8 @@ resource "google_app_engine_application" "app_engine_fastapi_static_app_top_leve
   location_id = var.gcp_region
 }
 
+# For a successful teardown, decouple from Terraform with
+# terragrunt state rm google_app_engine_standard_app_version.app_engine_standard_fastapi_static_app
 resource "google_app_engine_standard_app_version" "app_engine_standard_fastapi_static_app" {
   version_id = "v1"
   service    = "default"
